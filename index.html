@@ -5,6 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> movies </title>
      <style>
+
+         .hover-h1 {
+  text-decoration: none; 
+  cursor: pointer;
+  transition: 0.9s;    
+}
+
+.hover-h1 h1 {
+  color: aliceblue; /* رنگ اولیه */
+  text-align: center;
+  transition: 0.9s;
+}
+
+.hover-h1:hover h1 {
+  color: red;   /* تغییر رنگ روی هاور */
+}
+
   /* حالت عادی (لپ‌تاپ و دسکتاپ) */
   img {
     height: auto;
@@ -21,8 +38,10 @@
 </head>
 <body style="background-image: url('abstract_background_12.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
    
-    <!-- <h1 style="color: aliceblue;text-align: center;">فیلم هایی که  ذهن شمارا تکان می‌دهند</h1> -->
-    <h1 style=" color: aliceblue;text-align: center; ">  فیلم‌ هایی که ذهن را درگیر و روح را بیدار می‌ کنند </h1> 
+      <a href="#" class="hover-h1">
+  <h1>فیلم‌ هایی که ذهن را درگیر و روح را بیدار می‌ کنند</h1>
+</a>
+
       
     <!-- فیلم اول  -->
 
@@ -135,3 +154,4 @@
 </body>
 
 </html>
+
